@@ -1,0 +1,45 @@
+courseCode,title,creditHours,semester,offeredThisTerm
+CSC100,Introduction to ICT,3,1,False
+CSC101,Programming Fundamentals,4,1,False
+MTH101,Calculus I,3,1,False
+ENG101,English Composition,3,1,False
+HUM100,Ideology and Constitution of Pakistan,2,1,False
+PHY110,Applied Physics,3,2,True
+MTH102,Calculus II,3,2,True
+CSC102,Object Oriented Programming,4,2,True
+ENG102,Technical Writing,3,2,True
+CSC103,Digital Logic Design,3,2,True
+HUM101,Islamic Studies,2,2,True
+CSC231,Discrete Structures,3,3,False
+MTH231,Linear Algebra,3,3,False
+CSC232,Python for Data Science,3,3,False
+ECO231,Principles of Economics,2,3,False
+CSC234,Web Fundamentals,3,3,False
+CSC241,Data Structures and Algorithms,4,4,True
+CSC243,Database Systems,3,4,True
+CSC245,Computer Organization,3,4,True
+MTH241,Probability and Statistics,3,4,True
+CSC247,Software Engineering,3,4,True
+HUM241,Pakistan Studies,2,4,True
+CSC351,Operating Systems,3,5,False
+CSC352,Theory of Automata,3,5,False
+CSC353,Software Design and Architecture,3,5,False
+CSC354,Software Project Management,3,5,False
+MTH351,Numerical Computing,3,5,False
+CSC361,Web Engineering,3,6,True
+CSC362,Artificial Intelligence,3,6,True
+CSC363,Cloud Computing,3,6,True
+CSC364,Computer Networks,3,6,True
+CSC365,Information Security,3,6,True
+CSC366,Mobile App Development,3,6,True
+CSC367,Human Computer Interaction,2,6,True
+CSC471,Compiler Construction,3,7,False
+CSC472,Parallel Computing,3,7,False
+CSC473,Final Year Project I,3,7,False
+CSC474,Technical Elective,3,7,False
+MGT471,Management for Engineers,2,7,False
+CSC481,Final Year Project II,3,8,True
+CSC482,Distributed Systems,3,8,True
+CSC483,Machine Learning,3,8,True
+CSC484,Professional Practices,2,8,True
+CSC485,Entrepreneurship,2,8,True

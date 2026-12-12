@@ -1,0 +1,20 @@
+{
+  "name": "universityos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "UniversityOS - Smart University Registration & Fee Portal (CITE 2026, University Chaos)",
+  "scripts": {
+    "install:all": "npm install && npm --prefix backend install && npm --prefix frontend install",
+    "dev": "concurrently -n api,web -c blue,green \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "seed": "npm --prefix backend run seed",
+    "seed:reset": "npm --prefix backend run seed:reset",
+    "loadtest": "npm --prefix backend run loadtest",
+    "verify:dataset": "npm --prefix backend run verify:dataset",
+    "test": "npm --prefix backend test && npm --prefix frontend test",
+    "test:unit": "npm --prefix backend run test:unit && npm --prefix frontend test",
+    "build": "npm --prefix frontend run build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

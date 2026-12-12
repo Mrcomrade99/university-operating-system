@@ -1,0 +1,23 @@
+challanNumber,verificationCode,expectedResult,note
+CH-2027S-00040,T3VPD4EV,GENUINE_PAID,valid challan with correct code
+CH-2027S-00102,3H7YG4RW,GENUINE_PAID,valid challan with correct code
+CH-2027S-00001,MGWTEUWL,GENUINE_PAID,valid challan with correct code
+CH-2027S-00066,7R3RW4C9,GENUINE_PAID,valid challan with correct code
+CH-2027S-00052,9BVQZF74,GENUINE_PAID,valid challan with correct code
+CH-2027S-00105,9XMHFYRK,GENUINE_PAID,valid challan with correct code
+CH-2027S-00110,VQM4SCS7,GENUINE_PAID,valid challan with correct code
+CH-2027S-00118,GE2CJ6BU,GENUINE_PAID,valid challan with correct code
+CH-2027S-00152,92Y3T74C,INVALID_CODE,"real challan number, wrong code"
+CH-2027S-00062,EVFDPRNZ,INVALID_CODE,"real challan number, wrong code"
+CH-2027S-00014,MEST9EKE,INVALID_CODE,"real challan number, wrong code"
+CH-2027S-00197,66KB5RA5,INVALID_CODE,"real challan number, wrong code"
+CH-2027S-00009,,UNPAID,genuine challan that has not been paid
+CH-2027S-00061,,UNPAID,genuine challan that has not been paid
+CH-2027S-00130,,UNPAID,genuine challan that has not been paid
+CH-2027S-00045,,REJECTED,challan rejected by admin
+CH-2027S-00155,,REJECTED,challan rejected by admin
+CH-2027S-93939,UB24A93Q,NOT_FOUND,fake challan number that does not exist
+CH-2027S-93249,GK9TD5UP,NOT_FOUND,fake challan number that does not exist
+CH-2027S-98857,242VV7LM,NOT_FOUND,fake challan number that does not exist
+CH-2027S-90321,EP5A6RMW,NOT_FOUND,fake challan number that does not exist
+CH-2027S-94889,7BFLTM7D,NOT_FOUND,fake challan number that does not exist

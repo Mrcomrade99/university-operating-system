@@ -1,0 +1,25 @@
+code,title,creditHours,semester,department,totalSeats,enrolledCount
+PHY110,Applied Physics,3,2,Computing,60,9
+MTH102,Calculus II,3,2,Computing,60,6
+CSC102,Object Oriented Programming,4,2,Computing,60,7
+ENG102,Technical Writing,3,2,Computing,60,8
+CSC103,Digital Logic Design,3,2,Computing,60,4
+HUM101,Islamic Studies,2,2,Computing,60,5
+CSC241,Data Structures and Algorithms,4,4,Computing,60,6
+CSC243,Database Systems,3,4,Computing,60,5
+CSC245,Computer Organization,3,4,Computing,60,6
+MTH241,Probability and Statistics,3,4,Computing,60,1
+CSC247,Software Engineering,3,4,Computing,60,4
+HUM241,Pakistan Studies,2,4,Computing,60,5
+CSC361,Web Engineering,3,6,Computing,60,3
+CSC362,Artificial Intelligence,3,6,Computing,60,2
+CSC363,Cloud Computing,3,6,Computing,3,2
+CSC364,Computer Networks,3,6,Computing,60,1
+CSC365,Information Security,3,6,Computing,60,1
+CSC366,Mobile App Development,3,6,Computing,5,1
+CSC367,Human Computer Interaction,2,6,Computing,60,1
+CSC481,Final Year Project II,3,8,Computing,60,0
+CSC482,Distributed Systems,3,8,Computing,60,0
+CSC483,Machine Learning,3,8,Computing,60,0
+CSC484,Professional Practices,2,8,Computing,60,0
+CSC485,Entrepreneurship,2,8,Computing,4,0

@@ -1,0 +1,25 @@
+courseCode,title,type,semester,date,startTime,durationMinutes,room,totalMarks,isDateSheetPublished,isResultPublished,demoNote
+PHY110,Final Exam - Applied Physics,final,2,2027-05-10,09:00,120,LH-1,100,False,False,
+MTH102,Final Exam - Calculus II,final,2,2027-05-10,14:00,120,LH-1,100,False,False,
+CSC102,Final Exam - Object Oriented Programming,final,2,2027-05-11,09:00,180,LH-1,100,False,False,
+ENG102,Final Exam - Technical Writing,final,2,2027-05-11,14:00,120,LH-1,100,False,False,
+CSC103,Final Exam - Digital Logic Design,final,2,2027-05-12,09:00,120,LH-1,100,False,False,
+HUM101,Final Exam - Islamic Studies,final,2,2027-05-12,14:00,120,LH-1,100,False,False,
+CSC241,Final Exam - Data Structures and Algorithms,final,4,2027-05-10,09:00,180,LH-2,100,False,False,"ROOM CLASH with CSC361 (same room, same time)"
+CSC243,Final Exam - Database Systems,final,4,2027-05-10,14:00,120,LH-2,100,False,False,
+CSC245,Final Exam - Computer Organization,final,4,2027-05-11,09:00,120,LH-2,100,False,False,
+MTH241,Final Exam - Probability and Statistics,final,4,2027-05-11,14:00,120,LH-2,100,False,False,
+CSC247,Final Exam - Software Engineering,final,4,2027-05-12,09:00,120,LH-2,100,False,False,
+HUM241,Final Exam - Pakistan Studies,final,4,2027-05-12,14:00,120,LH-2,100,False,False,
+CSC361,Final Exam - Web Engineering,final,6,2027-05-10,09:00,120,LH-2,100,False,False,"ROOM CLASH with CSC241 (same room, same time) - clash detection must catch this"
+CSC362,Final Exam - Artificial Intelligence,final,6,2027-05-10,14:00,120,LH-3,100,False,False,STUDENT CLASH: CSC362 and CSC365 share the same date and time (semester 6 students take both)
+CSC363,Final Exam - Cloud Computing,final,6,2027-05-11,09:00,120,LH-3,100,False,False,
+CSC364,Final Exam - Computer Networks,final,6,2027-05-11,14:00,120,LH-3,100,False,False,
+CSC365,Final Exam - Information Security,final,6,2027-05-10,14:00,120,LH-3,100,False,False,STUDENT CLASH: CSC362 and CSC365 share the same date and time (semester 6 students take both)
+CSC366,Final Exam - Mobile App Development,final,6,2027-05-12,09:00,120,LH-3,100,False,False,
+CSC367,Final Exam - Human Computer Interaction,final,6,2027-05-12,14:00,120,LH-3,100,False,False,
+CSC481,Final Exam - Final Year Project II,final,8,2027-05-10,09:00,120,LH-4,100,False,False,
+CSC482,Final Exam - Distributed Systems,final,8,2027-05-10,14:00,120,LH-4,100,False,False,
+CSC483,Final Exam - Machine Learning,final,8,2027-05-11,09:00,120,LH-4,100,False,False,
+CSC484,Final Exam - Professional Practices,final,8,2027-05-11,14:00,120,LH-4,100,False,False,
+CSC485,Final Exam - Entrepreneurship,final,8,2027-05-12,09:00,120,LH-4,100,False,False,
